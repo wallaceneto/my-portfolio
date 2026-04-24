@@ -1,0 +1,83 @@
+import styled from "styled-components";
+
+const Container = styled.div`
+  background-color: #EFEEED;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-block: 60px;
+  border-radius: 0 0 160px 160px;
+`;
+
+const Profile = styled.div`
+  margin-bottom: 30px;
+`;
+
+const ThemeButton = styled.div`
+  position: absolute;
+  left: 45px;
+  
+  .iconButtom {
+    font-size: 30px;
+    color: #000;
+  }
+`;
+
+const ProfilePic = styled.div`
+  width: 170px;
+  height: 170px;
+  background-color: #FFF;
+  border-radius: 288px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  img {
+    width: 160px;
+    height: 160px;
+  }
+`;
+
+const ProfileLabel = styled.div`
+  position: absolute;
+  background-color: #FFF;
+  border-radius: 80px;
+  padding-inline: 16px;
+  padding-block: 8px;
+  margin-left: 120px;
+`;
+
+const Title = styled.h1`
+  font-size: 35px;
+  font-weight: 700;
+`;
+
+const Line = styled.span`
+  background-color: #000;
+  height: 3px;
+  width: 20px;
+  border-radius: 80px;
+  margin-block: 20px;
+`;
+
+const Text = styled.p`
+  font-size: 20px;
+  font-weight: 400;
+  text-align: center;
+`;
+
+const IconContainer = styled.div`
+  margin-top: 30px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  cursor: pointer;
+
+  .iconButtom {
+    font-size: 45px;
+    color: #000;
+  }
+`;
+
+
+export { Container, ThemeButton, Profile, ProfilePic, ProfileLabel, Title, Text, Line, IconContainer }

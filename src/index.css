@@ -6,15 +6,15 @@
 }
 
 [data-theme="dark"] {
-  --primary-bg: #1A1A1A;
-  --secondary-bg: #242424;
+  --primary-bg: #242424;
+  --secondary-bg: #1A1A1A;
   --text: #FFF;
   --divider: #D9D9D9;
 }
 
 [data-theme="light"] {
-  --primary-bg: #EFEEED;
-  --secondary-bg: #F6F6F6;
+  --primary-bg: #F6F6F6;
+  --secondary-bg: #EFEEED;
   --text: #000;
   --divider: #D9D9D9;
 }

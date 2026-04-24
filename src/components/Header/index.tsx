@@ -1,0 +1,46 @@
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import * as Styled from './styles'
+import { faGithub } from '@fortawesome/free-brands-svg-icons/faGithub'
+import { faLinkedin } from '@fortawesome/free-brands-svg-icons/faLinkedin'
+import { faEnvelope } from '@fortawesome/free-regular-svg-icons'
+import { faCircleHalfStroke } from '@fortawesome/free-solid-svg-icons'
+
+export default function Header() {
+  return (
+    <Styled.Container>
+      <Styled.ThemeButton>
+        <FontAwesomeIcon icon={faCircleHalfStroke} className="iconButtom" />
+      </Styled.ThemeButton>
+
+      <Styled.Profile>
+        <Styled.ProfileLabel>
+          <p>Front-end web & mobile  💻</p>
+        </Styled.ProfileLabel>
+        <Styled.ProfilePic>
+          <img src='profile.png' />
+        </Styled.ProfilePic>
+      </Styled.Profile>
+
+      <Styled.Title>
+        Wallace Neto
+      </Styled.Title>
+      <Styled.Line />
+      <Styled.Text>
+        Desenvolvendo interfaces com foco em <br /> experiência do usuário
+      </Styled.Text>
+
+      <Styled.IconContainer>
+        <a href='https://github.com/wallaceneto' target='_blank'>
+          <FontAwesomeIcon icon={faGithub} className="iconButtom" />
+        </a>
+        <a href='https://www.linkedin.com/in/wallace-neto-550b42161/' target='_blank'>
+          <FontAwesomeIcon icon={faLinkedin} className="iconButtom" />
+        </a>
+        <a href='mailto:wallace.neto@outlook.com' target='_blank'>
+          <FontAwesomeIcon icon={faEnvelope} className="iconButtom" />
+        </a>
+      </Styled.IconContainer>
+    </Styled.Container>
+  )
+}
+

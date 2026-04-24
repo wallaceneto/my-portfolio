@@ -1,11 +1,12 @@
 import './App.css'
+import Header from './components/Header'
 
 function App() {
+
   return (
-    <>
-      <h2>Wallace Neto</h2>
-      <p>Desenvolvendo interfaces com foco em experiência do usuário</p>
-    </>
+    <div className='App'>
+      <Header />
+    </div>
   )
 }
 
