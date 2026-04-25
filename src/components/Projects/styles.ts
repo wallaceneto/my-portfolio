@@ -1,11 +1,9 @@
 import styled from "styled-components";
 
-const Container = styled.div`
-  background-color: ${props => props.theme.colors.secondaryBg};
+const Container = styled.div` 
   padding-inline: 25px;
-  padding-top: 198px;
+  padding-top: 50px;
   padding-bottom: 120px;
-  margin-top: -150px;
 `;
 
 const Title = styled.h1`

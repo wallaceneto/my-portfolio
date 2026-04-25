@@ -5,8 +5,11 @@ const Container = styled.div`
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding-block: 60px;
+  padding-top: 60px;
+  padding-bottom: 60px;
   border-radius: 0 0 160px 160px;
+  position: relative;
+  z-index: 0;
 `;
 
 const Profile = styled.div`
