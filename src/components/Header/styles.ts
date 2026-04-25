@@ -1,7 +1,7 @@
 import styled from "styled-components";
 
 const Container = styled.div`
-  background-color: #EFEEED;
+  background-color: ${props => props.theme.colors.secondaryBg};
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -13,13 +13,16 @@ const Profile = styled.div`
   margin-bottom: 30px;
 `;
 
-const ThemeButton = styled.div`
+const ThemeButton = styled.button`
   position: absolute;
   left: 45px;
+  cursor: pointer;
+  border: 0px; 
+  background-color: var(--primary-bg);
   
   .iconButtom {
     font-size: 30px;
-    color: #000;
+    color: ${props => props.theme.colors.text};
   }
 `;
 
@@ -48,12 +51,13 @@ const ProfileLabel = styled.div`
 `;
 
 const Title = styled.h1`
+  color: ${props => props.theme.colors.text};
   font-size: 35px;
   font-weight: 700;
 `;
 
 const Line = styled.span`
-  background-color: #000;
+  background-color: ${props => props.theme.colors.text};
   height: 3px;
   width: 20px;
   border-radius: 80px;
@@ -61,6 +65,7 @@ const Line = styled.span`
 `;
 
 const Text = styled.p`
+  color: ${props => props.theme.colors.text};
   font-size: 20px;
   font-weight: 400;
   text-align: center;
@@ -75,7 +80,7 @@ const IconContainer = styled.div`
 
   .iconButtom {
     font-size: 45px;
-    color: #000;
+    color: ${props => props.theme.colors.text};
   }
 `;
 

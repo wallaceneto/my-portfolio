@@ -4,11 +4,12 @@ import { faGithub } from '@fortawesome/free-brands-svg-icons/faGithub'
 import { faLinkedin } from '@fortawesome/free-brands-svg-icons/faLinkedin'
 import { faEnvelope } from '@fortawesome/free-regular-svg-icons'
 import { faCircleHalfStroke } from '@fortawesome/free-solid-svg-icons'
+import type { HeaderProps } from './types'
 
-export default function Header() {
+export default function Header({ isDark, setIsDark }: HeaderProps) {
   return (
     <Styled.Container>
-      <Styled.ThemeButton>
+      <Styled.ThemeButton onClick={() => setIsDark(!isDark)}>
         <FontAwesomeIcon icon={faCircleHalfStroke} className="iconButtom" />
       </Styled.ThemeButton>
 
