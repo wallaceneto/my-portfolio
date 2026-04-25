@@ -5,6 +5,7 @@ import Header from './components/Header'
 import { darkTheme, lightTheme } from './themes/theme.ts';
 import TechCarousel from './components/TechCarousel/index.tsx';
 import Projects from './components/Projects/index.tsx';
+import Footer from './components/Footer/index.tsx';
 
 function App() {
   const [isDark, setIsDark] = useState(false);
@@ -15,6 +16,7 @@ function App() {
         <Header isDark={isDark} setIsDark={setIsDark} />
         <TechCarousel isDark={isDark} />
         <Projects />
+        <Footer />
       </div>
     </ThemeProvider>
   )
