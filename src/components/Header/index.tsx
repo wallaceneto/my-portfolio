@@ -1,9 +1,9 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import * as Styled from './styles'
 import { faGithub } from '@fortawesome/free-brands-svg-icons/faGithub'
 import { faLinkedin } from '@fortawesome/free-brands-svg-icons/faLinkedin'
 import { faEnvelope } from '@fortawesome/free-regular-svg-icons'
 import { faCircleHalfStroke } from '@fortawesome/free-solid-svg-icons'
+import * as Styled from './styles'
 import type { HeaderProps } from './types'
 
 export default function Header({ isDark, setIsDark }: HeaderProps) {
