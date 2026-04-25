@@ -1,7 +1,7 @@
 export const lightTheme = {
   colors: {
     primaryBg: "#F6F6F6",
-    secondaryBg: "#EFEEED",
+    secondaryBg: "#ECEBE9",
     text: "#000",
     divider: "#D9D9D9",
   },

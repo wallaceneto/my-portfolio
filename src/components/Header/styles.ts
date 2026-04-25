@@ -18,7 +18,7 @@ const ThemeButton = styled.button`
   left: 45px;
   cursor: pointer;
   border: 0px; 
-  background-color: var(--primary-bg);
+  background-color: ${props => props.theme.colors.secondaryBg};
   
   .iconButtom {
     font-size: 30px;

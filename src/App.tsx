@@ -4,6 +4,7 @@ import './App.css'
 import Header from './components/Header'
 import { darkTheme, lightTheme } from './themes/theme.ts';
 import TechCarousel from './components/TechCarousel/index.tsx';
+import Projects from './components/Projects/index.tsx';
 
 function App() {
   const [isDark, setIsDark] = useState(false);
@@ -12,7 +13,8 @@ function App() {
     <ThemeProvider theme={isDark ? darkTheme : lightTheme}>
       <div className='App' data-theme={isDark ? 'dark' : 'light'}>
         <Header isDark={isDark} setIsDark={setIsDark} />
-        <TechCarousel />
+        <TechCarousel isDark={isDark} />
+        <Projects />
       </div>
     </ThemeProvider>
   )
