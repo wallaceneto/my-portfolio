@@ -2,8 +2,9 @@ import * as Styled from './styles';
 import ProjectCard from '../ProjectCard';
 
 import AllProjects from '../../mocks/AllProjects.json';
+import type { ProjectsProps } from './types';
 
-export default function Projects() {
+export default function Projects({ handleOpenModal }: ProjectsProps) {
   return (
     <Styled.Container>
       <Styled.Title>Meus projetos</Styled.Title>
@@ -14,6 +15,7 @@ export default function Projects() {
         {AllProjects.map((item) =>
           <ProjectCard
             project={item}
+            handleOpenModal={handleOpenModal}
           />
         )}
       </Styled.ProjectCardContainer>

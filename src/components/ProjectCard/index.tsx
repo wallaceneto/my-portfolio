@@ -3,9 +3,9 @@ import { faChevronRight } from '@fortawesome/free-solid-svg-icons';
 import * as Styled from './styles';
 import type { ProjectCardProps } from './types';
 
-export default function ProjectCard({ project }: ProjectCardProps) {
+export default function ProjectCard({ project, handleOpenModal }: ProjectCardProps) {
   return (
-    <Styled.Container $color={project.color}>
+    <Styled.Container $color={project.color} onClick={() => handleOpenModal(project)}>
       <Styled.ImagesContainer>
         <Styled.Browser>
           <Styled.Tabs>

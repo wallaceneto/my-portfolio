@@ -5,8 +5,10 @@ export type ProjectType = {
   description: string,
   color: string,
   platform: string,
+  tags: string[],
   repository?: string,
   apk?: string,
-  tags: string[],
+  playstore?: string,
+  site?: string,
   images?: string[],
 };
