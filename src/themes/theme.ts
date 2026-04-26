@@ -12,7 +12,7 @@ export const darkTheme = {
     primaryBg: "#242424",
     secondaryBg: "#1A1A1A",
     text: "#FFF",
-    divider: "#D9D9D9",
+    divider: "#949494",
   },
 };
 

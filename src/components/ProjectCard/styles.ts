@@ -1,0 +1,100 @@
+import styled from "styled-components";
+
+const Container = styled.div<{ $color?: string }>`
+  display: flex;
+  flex-direction: column;
+  height: 458px; 
+  width: 580px;
+  background-color: ${props => props.theme.colors.primaryBg};
+  margin-bottom: 50px;
+  justify-self: center;
+  border: 5px solid;
+  border-radius: 10px;
+  border-color: ${props => props.theme.colors.divider};
+  cursor: pointer;
+`;
+
+const Browser = styled.div`
+  right: 0px;
+  padding-top: 5px;
+  background-color: ${props => props.theme.colors.divider};
+  display: flex;
+  justify-content: space-between;
+
+  p {
+    font-size: 14px;
+    color: #000;
+  };
+
+  .close {
+    font-weight: bold;
+    margin-right: 10px;
+  };
+`;
+
+const Tabs = styled.div`
+  display: flex;
+
+  .tab {
+    background-color: #FFF;
+    padding-block: 5px;
+    padding-inline: 10px;
+    border-radius: 5px 5px 0 0;
+  };
+
+  .inactiveTab {
+    background-color: #ffffff80;
+    padding-block: 5px;
+    padding-inline: 15px;
+    border-radius: 5px 5px 0 0;
+    margin-left: -5px;
+  };
+`;
+
+const ImagesContainer = styled.div`
+  height: 228px;
+  background-color: #FFF;
+`;
+
+const Content = styled.div`
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+`;
+
+const TextContainer = styled.div`
+  padding-block: 20px;
+  padding-inline: 25px;
+`;
+
+const Title = styled.h1<{ $color?: string }>`
+  color: ${props => props.theme.colors.text};
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+`;
+
+const Text = styled.p`
+  color: ${props => props.theme.colors.text};
+  font-size: 20px;
+  text-align: justify;
+`;
+
+const Link = styled.p`
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-inline: 25px;
+  margin-bottom: 20px;
+  gap: 10px;
+
+  p {
+    color: ${props => props.theme.colors.text};
+    font-size: 20px;
+    font-weight: 700;
+    text-decoration-line: underline;
+  };
+`;
+
+export { Container, Title, Text, Browser, Tabs, ImagesContainer, Content, TextContainer, Link }

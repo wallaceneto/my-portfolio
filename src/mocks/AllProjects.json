@@ -2,31 +2,46 @@
   {
     "id": 0,
     "name": "Jogabilista",
+    "sumary": "App para buscar, catalogar e avaliar jogos em um acervo pessoal. Baseado nos métodos de avaliação do Jogabilidade.",
     "description": "",
+    "color": "#FFCD0E",
+    "platform": "mobile",
+    "repository": "",
+    "apk": "",
+    "tags": [],
     "images": []
   },
   {
     "id": 1,
-    "name": "Motum App",
+    "name": "Motum Driver",
+    "sumary": "Uma plataforma intuitiva que conecta entregadores a solicitações de coleta e entrega em tempo real.",
     "description": "",
+    "color": "#191919",
+    "platform": "mobile",
+    "tags": [],
     "images": []
   },
   {
     "id": 2,
     "name": "Vampire Survivors guide",
+    "sumary": "Um app guia para o jogo “Vampire Survivors”, com um catalogo de como obter e evoluir todas as armas do jogo base e do dlc “Ode To Castlevania”.",
     "description": "",
-    "images": []
-  },
-  {
-    "id": 3,
-    "name": "Instragam Clone",
-    "description": "",
+    "color": "#5A0A0B",
+    "platform": "mobile",
+    "repository": "",
+    "apk": "",
+    "tags": [],
     "images": []
   },
   {
     "id": 4,
     "name": "Alphaz TV+",
+    "sumary": "Um site integrado com o youtube, que visa reunir e divulgar o trabalho do grupo musical japonês XG.",
     "description": "",
+    "color": "#272727",
+    "platform": "web",
+    "repository": "",
+    "tags": [],
     "images": []
   }
 ]

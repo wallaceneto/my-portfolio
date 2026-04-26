@@ -21,7 +21,7 @@ const Divider = styled.div`
 
 const ProjectCardContainer = styled.div`
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(420px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(580px, 1fr));
 `;
 
 const ProjectCard = styled.div`

@@ -1,4 +1,5 @@
 import * as Styled from './styles';
+import ProjectCard from '../ProjectCard';
 
 import AllProjects from '../../mocks/AllProjects.json';
 
@@ -11,9 +12,9 @@ export default function Projects() {
 
       <Styled.ProjectCardContainer>
         {AllProjects.map((item) =>
-          <Styled.ProjectCard key={item.id}>
-            <p>{item.name}</p>
-          </Styled.ProjectCard>
+          <ProjectCard
+            project={item}
+          />
         )}
       </Styled.ProjectCardContainer>
     </Styled.Container>
