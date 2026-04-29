@@ -3,8 +3,7 @@ import styled from "styled-components";
 const Container = styled.div<{ $color?: string }>`
   display: flex;
   flex-direction: column;
-  height: 458px; 
-  width: 580px;
+  width: 440px;
   background-color: ${props => props.theme.colors.primaryBg};
   margin-bottom: 50px;
   justify-self: center;
@@ -64,37 +63,40 @@ const Content = styled.div`
 `;
 
 const TextContainer = styled.div`
-  padding-block: 20px;
-  padding-inline: 25px;
+  padding: 20px;
 `;
 
 const Title = styled.h1<{ $color?: string }>`
   color: ${props => props.theme.colors.text};
-  font-size: 28px;
+  font-size: 22px;
   font-weight: 700;
-  margin-bottom: 20px;
+  margin-bottom: 10px;
 `;
 
 const Text = styled.p`
   color: ${props => props.theme.colors.text};
-  font-size: 20px;
+  font-size: 16px;
   text-align: justify;
 `;
 
-const Link = styled.p`
+const Link = styled.div`
   display: flex;
   justify-content: flex-end;
   align-items: center;
   margin-inline: 25px;
   margin-bottom: 20px;
-  gap: 10px;
+  gap: 5px;
 
   p {
     color: ${props => props.theme.colors.text};
-    font-size: 20px;
+    font-size: 15px;
     font-weight: 700;
     text-decoration-line: underline;
   };
+
+  .icon {
+    color: ${props => props.theme.colors.text};
+  }
 `;
 
 export { Container, Title, Text, Browser, Tabs, ImagesContainer, Content, TextContainer, Link }

@@ -1,35 +1,44 @@
+import useEmblaCarousel from 'embla-carousel-react';
+import AutoScroll from 'embla-carousel-auto-scroll';
 import * as Styled from './styles';
 import type { TechCarouselProps } from './types';
 
 import reactLogo from '../../assets/react.png';
 import typescriptLogo from '../../assets/typescript.png';
-import htmlLogo from '../../assets/html.png';
-import cssLogo from '../../assets/css.png';
+import html5Logo from '../../assets/html.png';
+import css3Logo from '../../assets/css.png';
 import flutterLogo from '../../assets/flutter.png';
 import flutterDarkLogo from '../../assets/flutter-dark.png';
 
+const logos = [
+  { name: 'react', img: reactLogo },
+  { name: 'typescript', img: typescriptLogo },
+  { name: 'html5', img: html5Logo },
+  { name: 'css3', img: css3Logo },
+  { name: 'flutter', img: flutterLogo, imgDark: flutterDarkLogo },
+];
+
 export default function TechCarousel({ isDark }: TechCarouselProps) {
+  const [emblaRef] = useEmblaCarousel({ loop: true }, [
+    AutoScroll({
+      speed: 1,
+      stopOnInteraction: false,
+    })
+  ]);
+
   return (
-    <Styled.Container>
-      <Styled.Logo>
-        <img src={reactLogo} alt='logo react' />
-      </Styled.Logo>
-      <Styled.Logo>
-        <img src={typescriptLogo} alt='logo typescript' />
-      </Styled.Logo>
-      <Styled.Logo>
-        <img src={htmlLogo} alt='logo html 5' />
-      </Styled.Logo>
-      <Styled.Logo>
-        <img src={cssLogo} alt='logo css 3' />
-      </Styled.Logo>
-      <Styled.Logo>
-        <img
-          src={isDark ? flutterDarkLogo : flutterLogo}
-          className='flutter'
-          alt='logo flutter'
-        />
-      </Styled.Logo>
-    </Styled.Container>
+    <Styled.Viewport ref={emblaRef}>
+      <Styled.Container>
+        {logos.map((item) =>
+          <Styled.Logo key={item.name}>
+            <img
+              src={isDark && item.imgDark ? item.imgDark : item.img}
+              alt={`logo ${item.name}`}
+              className={item.name}
+            />
+          </Styled.Logo>
+        )}
+      </Styled.Container>
+    </Styled.Viewport>
   )
 }

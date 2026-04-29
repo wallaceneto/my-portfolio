@@ -14,6 +14,7 @@ export default function Projects({ handleOpenModal }: ProjectsProps) {
       <Styled.ProjectCardContainer>
         {AllProjects.map((item) =>
           <ProjectCard
+            key={item.id}
             project={item}
             handleOpenModal={handleOpenModal}
           />

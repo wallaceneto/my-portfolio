@@ -10,18 +10,19 @@ const Title = styled.h1`
   color: ${props => props.theme.colors.text};
   font-weight: bold;
   text-align: center;
+  font-size: 30px;
 `;
 
 const Divider = styled.div`
   background-color: ${props => props.theme.colors.divider};
-  height: 4px;
-  margin-block: 40px;
+  height: 3px;
+  margin-block: 30px;
   border-radius: 20px;
 `;
 
 const ProjectCardContainer = styled.div`
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(580px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
 `;
 
 const ProjectCard = styled.div`

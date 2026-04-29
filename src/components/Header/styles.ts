@@ -30,8 +30,8 @@ const ThemeButton = styled.button`
 `;
 
 const ProfilePic = styled.div`
-  width: 170px;
-  height: 170px;
+  width: 150px;
+  height: 150px;
   background-color: #FFF;
   border-radius: 288px;
   display: flex;
@@ -39,8 +39,8 @@ const ProfilePic = styled.div`
   align-items: center;
 
   img {
-    width: 160px;
-    height: 160px;
+    width: 140px;
+    height: 140px;
   }
 `;
 
@@ -48,20 +48,24 @@ const ProfileLabel = styled.div`
   position: absolute;
   background-color: #FFF;
   border-radius: 80px;
-  padding-inline: 16px;
-  padding-block: 8px;
-  margin-left: 120px;
+  padding-inline: 10px;
+  padding-block: 5px;
+  margin-left: 105px;
+
+  p {
+    font-size: 15px;
+  }
 `;
 
 const Title = styled.h1`
   color: ${props => props.theme.colors.text};
-  font-size: 35px;
+  font-size: 30px;
   font-weight: 700;
 `;
 
 const Line = styled.span`
   background-color: ${props => props.theme.colors.text};
-  height: 3px;
+  height: 2px;
   width: 20px;
   border-radius: 80px;
   margin-block: 20px;
@@ -69,7 +73,7 @@ const Line = styled.span`
 
 const Text = styled.p`
   color: ${props => props.theme.colors.text};
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 400;
   text-align: center;
 `;
@@ -82,7 +86,7 @@ const IconContainer = styled.div`
   cursor: pointer;
 
   .iconButtom {
-    font-size: 45px;
+    font-size: 35px;
     color: ${props => props.theme.colors.text};
   }
 `;

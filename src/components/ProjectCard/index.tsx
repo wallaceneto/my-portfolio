@@ -24,7 +24,7 @@ export default function ProjectCard({ project, handleOpenModal }: ProjectCardPro
       <Styled.Content>
         <Styled.TextContainer>
           <Styled.Title $color={project.color}>
-            {project.name} {project.platform === 'web' ? '💻' : '📱'}
+            {project.name}
           </Styled.Title>
 
           <Styled.Text>
@@ -33,11 +33,8 @@ export default function ProjectCard({ project, handleOpenModal }: ProjectCardPro
         </Styled.TextContainer>
 
         <Styled.Link>
-          <p>
-            Ver mais
-          </p>
-
-          <FontAwesomeIcon icon={faChevronRight} />
+          <p>Ver mais</p>
+          <FontAwesomeIcon icon={faChevronRight} className='icon' />
         </Styled.Link>
       </Styled.Content>
     </Styled.Container>

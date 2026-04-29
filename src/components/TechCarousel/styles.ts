@@ -1,25 +1,33 @@
 import styled from "styled-components";
 
-const Container = styled.div`
+const Viewport = styled.div`
+  overflow: hidden;
   background-color: ${props => props.theme.colors.primaryBg};
   margin-top: -150px;
-  padding-inline: 40px;
   padding-top: 220px;
   padding-bottom: 70px;
   border-radius: 0 0 160px 160px;
+`;
+
+const Container = styled.div`
   display: flex;
-  justify-content: space-around;
-  align-items: center;
+  backface-visibility: hidden;
 `;
 
 const Logo = styled.div`
+  display: flex;
+  flex: 0 0 20%;
+  min-width: 0;
+  justify-content: center;
+  align-items: center;
+
   img {
-    height: 80px;
+    height: 70px;
   }
 
   .flutter {
-    height: 60px;
+    height: 50px;
   }
 `;
 
-export { Container, Logo }
+export { Viewport, Container, Logo }
