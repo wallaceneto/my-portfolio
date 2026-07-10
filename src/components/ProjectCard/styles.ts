@@ -51,8 +51,13 @@ const Tabs = styled.div`
 `;
 
 const ImagesContainer = styled.div`
-  height: 228px;
-  background-color: #FFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+`;
+
+const Cover = styled.img`
+  height: 250px;
 `;
 
 const Content = styled.div`
@@ -99,4 +104,4 @@ const Link = styled.div`
   }
 `;
 
-export { Container, Title, Text, Browser, Tabs, ImagesContainer, Content, TextContainer, Link }
+export { Container, Title, Text, Browser, Tabs, ImagesContainer, Cover, Content, TextContainer, Link }

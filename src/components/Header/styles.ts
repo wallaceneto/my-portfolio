@@ -23,7 +23,7 @@ const ThemeButton = styled.button`
   border: 0px; 
   background-color: ${props => props.theme.colors.secondaryBg};
   
-  .iconButtom {
+  .iconButton {
     font-size: 30px;
     color: ${props => props.theme.colors.text};
   }
@@ -80,12 +80,12 @@ const Text = styled.p`
 
 const IconContainer = styled.div`
   margin-top: 30px;
-  display: flex;
+  display: flex;  
   gap: 8px;
   align-items: center;
   cursor: pointer;
 
-  .iconButtom {
+  .iconButton {
     font-size: 35px;
     color: ${props => props.theme.colors.text};
   }

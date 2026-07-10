@@ -2,16 +2,25 @@ import styled from "styled-components";
 
 const Container = styled.div`
   background-color: ${props => props.theme.colors.primaryBg};
-  justify-self: center;
-  padding-block: 50px;
-  padding-inline: 70px;
   border-radius: 20px;
-  margin-block: 50px;
-  margin-inline: 200px;
+  width: 90%;
+  padding-inline: 32px;
 `;
 
 const ImagesContainer = styled.div`
+  background-color: pink;
   height: 250px;
+`;
+
+const CloseButton = styled.button`
+  cursor: pointer;
+  border: 0px; 
+  background-color: ${props => props.theme.colors.primaryBg};
+  
+  .iconButton {
+    font-size: 30px;
+    color: ${props => props.theme.colors.text};
+  }
 `;
 
 const TitleContainer = styled.div`
@@ -48,6 +57,8 @@ const Tag = styled.div`
   padding-inline: 20px;
   padding-block : 5px;
   border-radius: 5px; 
+  display: flex;
+  align-items: center;  
 
   p {
     color: #FFF;
@@ -73,6 +84,7 @@ const DescriptionContainer = styled.div`
 export {
   Container,
   ImagesContainer,
+  CloseButton,
   TitleContainer,
   Dot,
   TagsContainer,

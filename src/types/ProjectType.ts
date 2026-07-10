@@ -10,5 +10,6 @@ export type ProjectType = {
   apk?: string,
   playstore?: string,
   site?: string,
+  imagesDirectory: string,
   images?: string[],
 };

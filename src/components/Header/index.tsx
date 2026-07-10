@@ -10,7 +10,7 @@ export default function Header({ isDark, setIsDark }: HeaderProps) {
   return (
     <Styled.Container>
       <Styled.ThemeButton onClick={() => setIsDark(!isDark)}>
-        <FontAwesomeIcon icon={faCircleHalfStroke} className="iconButtom" />
+        <FontAwesomeIcon icon={faCircleHalfStroke} className="iconButton" />
       </Styled.ThemeButton>
 
       <Styled.Profile>
@@ -32,13 +32,13 @@ export default function Header({ isDark, setIsDark }: HeaderProps) {
 
       <Styled.IconContainer>
         <a href='https://github.com/wallaceneto' target='_blank'>
-          <FontAwesomeIcon icon={faGithub} className="iconButtom" />
+          <FontAwesomeIcon icon={faGithub} className="iconButton" />
         </a>
         <a href='https://www.linkedin.com/in/wallace-neto-550b42161/' target='_blank'>
-          <FontAwesomeIcon icon={faLinkedin} className="iconButtom" />
+          <FontAwesomeIcon icon={faLinkedin} className="iconButton" />
         </a>
         <a href='mailto:wallace.neto@outlook.com' target='_blank'>
-          <FontAwesomeIcon icon={faEnvelope} className="iconButtom" />
+          <FontAwesomeIcon icon={faEnvelope} className="iconButton" />
         </a>
       </Styled.IconContainer>
     </Styled.Container>

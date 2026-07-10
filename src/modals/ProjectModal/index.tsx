@@ -1,11 +1,17 @@
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import LinkButton from '../../components/LinkButton';
 import * as Styled from './styles';
 import type { ProjectModalProps } from './types';
+import { faClose } from '@fortawesome/free-solid-svg-icons';
 
-export default function ProjectModal({ project }: ProjectModalProps) {
+export default function ProjectModal({ project, onClose }: ProjectModalProps) {
   return (
     <Styled.Container>
-      <Styled.ImagesContainer></Styled.ImagesContainer>
+      <Styled.ImagesContainer>
+        <Styled.CloseButton onClick={onClose}>
+          <FontAwesomeIcon icon={faClose} className='iconButton' />
+        </Styled.CloseButton>
+      </Styled.ImagesContainer>
 
       <Styled.TitleContainer>
         <h1>{project.name}</h1>
@@ -26,17 +32,10 @@ export default function ProjectModal({ project }: ProjectModalProps) {
         <p>{project.description}</p>
       </Styled.DescriptionContainer>
 
-      {project.repository &&
-        <LinkButton link={project.repository} type='repository' />
-      }
+      {project.repository && <LinkButton link={project.repository} type='repository' />}
+      {project.site && <LinkButton link={project.site} type='site' />}
+      {project.playstore && <LinkButton link={project.playstore} type='playstore' />}
 
-      {project.site &&
-        <LinkButton link={project.site} type='site' />
-      }
-      
-      {project.playstore &&
-        <LinkButton link={project.playstore} type='playstore' />
-      }
     </Styled.Container>
   )
 }

@@ -20,6 +20,11 @@ function App() {
     setOpenModal(true);
   }
 
+  const handleCloseModal = () => {
+    setCurrentProject(undefined);
+    setOpenModal(false);
+  }
+
   return (
     <ThemeProvider theme={isDark ? darkTheme : lightTheme}>
       <div className='App' data-theme={isDark ? 'dark' : 'light'}>
@@ -27,8 +32,9 @@ function App() {
           <Modal
             open={openModal}
             onClose={() => setOpenModal(false)}
+            className='ModalBg'
           >
-            <ProjectModal project={currentProject} />
+            <ProjectModal project={currentProject} onClose={handleCloseModal} />
           </Modal>
         }
 

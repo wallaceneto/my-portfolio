@@ -6,19 +6,21 @@ import type { ProjectCardProps } from './types';
 export default function ProjectCard({ project, handleOpenModal }: ProjectCardProps) {
   return (
     <Styled.Container $color={project.color} onClick={() => handleOpenModal(project)}>
-      <Styled.ImagesContainer>
-        <Styled.Browser>
-          <Styled.Tabs>
-            <div className='tab'>
-              <p>{project.name}</p>
-            </div>
-            <div className='inactiveTab'>
-              <p>{project.platform === 'web' ? "Website" : "Aplicativo mobile"}</p>
-            </div>
-          </Styled.Tabs>
+      <Styled.Browser>
+        <Styled.Tabs>
+          <div className='tab'>
+            <p>{project.name}</p>
+          </div>
+          <div className='inactiveTab'>
+            <p>{project.platform === 'web' ? "Website" : "Aplicativo mobile"}</p>
+          </div>
+        </Styled.Tabs>
 
-          <p className='close'>_ ◻ X</p>
-        </Styled.Browser>
+        <p className='close'>_ ◻ X</p>
+      </Styled.Browser>
+
+      <Styled.ImagesContainer>
+        <Styled.Cover src={`${project.imagesDirectory}cover.png`} alt={'banner do projeto ' + project.name} />
       </Styled.ImagesContainer>
 
       <Styled.Content>
