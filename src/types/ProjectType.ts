@@ -11,5 +11,5 @@ export type ProjectType = {
   playstore?: string,
   site?: string,
   imagesDirectory: string,
-  images?: string[],
+  images: number,
 };

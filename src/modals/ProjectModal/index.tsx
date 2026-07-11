@@ -3,20 +3,19 @@ import LinkButton from '../../components/LinkButton';
 import * as Styled from './styles';
 import type { ProjectModalProps } from './types';
 import { faClose } from '@fortawesome/free-solid-svg-icons';
+import ImagesGallery from '../../components/ImagesGallery';
 
 export default function ProjectModal({ project, onClose }: ProjectModalProps) {
   return (
     <Styled.Container>
-      <Styled.ImagesContainer>
+      <Styled.TitleContainer>
+        <h1>{project.platform === 'web' ? '💻 ' : '📱 '}{project.name}</h1>
+        <Styled.Dot />
+        <p>{project.platform === 'web' ? "Website" : "Aplicativo mobile"}</p>
+
         <Styled.CloseButton onClick={onClose}>
           <FontAwesomeIcon icon={faClose} className='iconButton' />
         </Styled.CloseButton>
-      </Styled.ImagesContainer>
-
-      <Styled.TitleContainer>
-        <h1>{project.name}</h1>
-        <Styled.Dot />
-        <p>{project.platform === 'web' ? "Website" : "Aplicativo mobile"}</p>
       </Styled.TitleContainer>
 
       <Styled.TagsContainer>
@@ -26,6 +25,8 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
           </Styled.Tag>
         )}
       </Styled.TagsContainer>
+
+      <ImagesGallery path={project.imagesDirectory} galleryLength={project.images} />
 
       <Styled.DescriptionContainer>
         <h1>Descrição:</h1>
