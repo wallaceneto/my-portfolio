@@ -3,7 +3,7 @@ import styled from "styled-components";
 const Container = styled.div<{ $color?: string }>`
   display: flex;
   flex-direction: column;
-  width: 440px;
+  width: 320px;
   background-color: ${props => props.theme.colors.primaryBg};
   margin-bottom: 50px;
   justify-self: center;
@@ -11,6 +11,10 @@ const Container = styled.div<{ $color?: string }>`
   border-radius: 10px;
   border-color: ${props => props.theme.colors.divider};
   cursor: pointer;
+
+  @media only screen and (min-width: 768px) {
+    width: 440px;
+  }
 `;
 
 const Browser = styled.div`
@@ -57,7 +61,11 @@ const ImagesContainer = styled.div`
 `;
 
 const Cover = styled.img`
-  height: 250px;
+  height: 150px;
+
+  @media only screen and (min-width: 768px) {
+    height: 250px;
+  }
 `;
 
 const Content = styled.div`

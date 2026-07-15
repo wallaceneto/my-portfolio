@@ -28,7 +28,7 @@
     "id": 2,
     "name": "Vampire Survivors guide",
     "sumary": "Um app de guia para o jogo “Vampire Survivors”, com um catalogo de como obter e evoluir todas as armas do jogo base e do dlc “Ode To Castlevania”.",
-    "description": "Um guia ilustrado para o jogo “Vampire Survivors”, com um catalogo de como obter e evoluir todas as armas do jogo base e do dlc “Ode To Castlevania”. O app apresenta visão detalhada para cada arma e suporte a troca de idioma entre português e inglês. O conteudo descritivo é retirado da wiki pública do jogo: www.vampire-survivors.fandom.com/wiki/Vampire_Survivors_Wiki",
+    "description": "Um guia ilustrado para o jogo “Vampire Survivors”, com um catalogo de como obter e evoluir todas as armas do jogo base e do dlc “Ode To Castlevania”. O app apresenta visão detalhada para cada arma e suporte a troca de idioma entre português e inglês. O conteudo descritivo é retirado da wiki pública do jogo.",
     "color": "#5A0A0B",
     "platform": "mobile",
     "repository": "https://github.com/wallaceneto/vs_wepon-guide",

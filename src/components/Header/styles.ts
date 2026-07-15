@@ -7,9 +7,13 @@ const Container = styled.div`
   align-items: center;
   padding-top: 60px;
   padding-bottom: 60px;
-  border-radius: 0 0 160px 160px;
+  border-radius: 0 0 60px 60px;
   position: relative;
   z-index: 0;
+
+  @media only screen and (min-width: 768px) {
+    border-radius: 0 0 160px 160px;
+  }
 `;
 
 const Profile = styled.div`

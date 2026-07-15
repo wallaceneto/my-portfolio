@@ -22,22 +22,12 @@ const Divider = styled.div`
 
 const ProjectCardContainer = styled.div`
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
-`;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
 
-const ProjectCard = styled.div`
-  height: 420px; 
-  width: 420px;
-  background-color: ${props => props.theme.colors.divider};
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin-bottom: 50px;
-  justify-self: center;
-
-  p {
-    font-size: 32px;
+@media only screen and (min-width: 768px) {
+    grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
   }
+
 `;
 
-export { Container, Title, Divider, ProjectCardContainer, ProjectCard }
+export { Container, Title, Divider, ProjectCardContainer }
