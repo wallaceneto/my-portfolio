@@ -38,7 +38,7 @@ const Container = styled.div`
 
 const CloseButton = styled.button`
   position: absolute;
-  top: 12px;
+  top: 24px;
   right: 12px;
   cursor: pointer;
   border: 0;

@@ -5,7 +5,7 @@ const Container = styled.div`
   align-items: center;
   justify-self: flex-start;
   gap: 20px;
-  margin-bottom: 40px;
+  margin-bottom: 24px;
 
   .icon {
     font-size: 30px;

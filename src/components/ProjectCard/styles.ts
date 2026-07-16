@@ -3,7 +3,7 @@ import styled from "styled-components";
 const Container = styled.div<{ $color?: string }>`
   display: flex;
   flex-direction: column;
-  width: 320px;
+  width: 380px;
   background-color: ${props => props.theme.colors.primaryBg};
   margin-bottom: 50px;
   justify-self: center;
@@ -48,7 +48,7 @@ const Tabs = styled.div`
   .inactiveTab {
     background-color: #ffffff80;
     padding-block: 5px;
-    padding-inline: 15px;
+    padding-inline: 10px;
     border-radius: 5px 5px 0 0;
     margin-left: -5px;
   };
@@ -61,7 +61,7 @@ const ImagesContainer = styled.div`
 `;
 
 const Cover = styled.img`
-  height: 150px;
+  height: 220px;
 
   @media only screen and (min-width: 768px) {
     height: 250px;

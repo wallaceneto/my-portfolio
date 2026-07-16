@@ -11,7 +11,7 @@ import ProjectModal from './modals/ProjectModal/index.tsx';
 import type { ProjectType } from './types/ProjectType.ts';
 
 function App() {
-  const [isDark, setIsDark] = useState(false);
+  const [isDark, setIsDark] = useState(true);
   const [openModal, setOpenModal] = useState(false);
   const [currentProject, setCurrentProject] = useState<ProjectType | undefined>();
 

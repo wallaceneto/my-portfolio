@@ -26,19 +26,6 @@
   },
   {
     "id": 2,
-    "name": "Vampire Survivors guide",
-    "sumary": "Um app de guia para o jogo “Vampire Survivors”, com um catalogo de como obter e evoluir todas as armas do jogo base e do dlc “Ode To Castlevania”.",
-    "description": "Um guia ilustrado para o jogo “Vampire Survivors”, com um catalogo de como obter e evoluir todas as armas do jogo base e do dlc “Ode To Castlevania”. O app apresenta visão detalhada para cada arma e suporte a troca de idioma entre português e inglês. O conteudo descritivo é retirado da wiki pública do jogo.",
-    "color": "#5A0A0B",
-    "platform": "mobile",
-    "repository": "https://github.com/wallaceneto/vs_wepon-guide",
-    "apk": "",
-    "tags": ["React Native", "Expo", "Typescript"],
-    "imagesDirectory": "projects/vs-weapon-guide/",
-    "images": 3
-  },
-  {
-    "id": 4,
     "name": "Alphaz TV+",
     "sumary": "Um site de fã que visa reunir e divulgar o trabalho do grupo musical japonês XG.",
     "description": "Um site de fã que visa reunir e divulgar o trabalho do grupo musical japonês XG. Oferece recursos como integração com o youtube, embed para visualização de vídeos, galeria de fotos e suporte aos idiomas português, inglês e espanhol. Desenvolvido com foco na responsividade para ser acessado em diversos aparelhos, como pc, tablet e smartphone.",
@@ -49,5 +36,18 @@
     "tags": ["React", "Vite", "Javascript", "Axios", "MUi"],
     "imagesDirectory": "projects/alphaztv/",
     "images": 4
+  },
+  {
+    "id": 3,
+    "name": "Vampire Survivors guide",
+    "sumary": "Um app de guia para o jogo “Vampire Survivors”, com um catalogo de como obter e evoluir todas as armas do jogo base e do dlc “Ode To Castlevania”.",
+    "description": "Um guia ilustrado para o jogo “Vampire Survivors”, com um catalogo de como obter e evoluir todas as armas do jogo base e do dlc “Ode To Castlevania”. O app apresenta visão detalhada para cada arma e suporte a troca de idioma entre português e inglês. O conteudo descritivo é retirado da wiki pública do jogo.",
+    "color": "#5A0A0B",
+    "platform": "mobile",
+    "repository": "https://github.com/wallaceneto/vs_wepon-guide",
+    "apk": "",
+    "tags": ["React Native", "Expo", "Typescript"],
+    "imagesDirectory": "projects/vs-weapon-guide/",
+    "images": 3
   }
 ]

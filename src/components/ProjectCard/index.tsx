@@ -12,7 +12,7 @@ export default function ProjectCard({ project, handleOpenModal }: ProjectCardPro
             <p>{project.name}</p>
           </div>
           <div className='inactiveTab'>
-            <p>{project.platform === 'web' ? "Website" : "Aplicativo mobile"}</p>
+            <p>{project.platform === 'web' ? "Site" : "App"}</p>
           </div>
         </Styled.Tabs>
 

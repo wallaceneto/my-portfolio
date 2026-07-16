@@ -14,8 +14,8 @@ export default function ImagesGallery({ path, galleryLength }: ImagesGalleryProp
     <Styled.Viewport ref={emblaRef}>
       <Styled.Container>
         {gallery.map((image, index) =>
-          <Styled.CarouselSlide>
-            <Styled.Image key={index} src={image} />
+          <Styled.CarouselSlide key={index}>
+            <Styled.Image src={image} />
           </Styled.CarouselSlide>
         )}
       </Styled.Container>

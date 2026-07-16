@@ -22,7 +22,7 @@ const Profile = styled.div`
 
 const ThemeButton = styled.button`
   position: absolute;
-  left: 45px;
+  left: 32px;
   cursor: pointer;
   border: 0px; 
   background-color: ${props => props.theme.colors.secondaryBg};
@@ -52,12 +52,16 @@ const ProfileLabel = styled.div`
   position: absolute;
   background-color: #FFF;
   border-radius: 80px;
-  padding-inline: 10px;
   padding-block: 5px;
+  padding-inline: 10px;
   margin-left: 105px;
 
   p {
-    font-size: 15px;
+    font-size: 12px;
+
+    @media only screen and (min-width: 768px) {
+      font-size: 15px;
+    }
   }
 `;
 
