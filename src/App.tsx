@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { ThemeProvider } from 'styled-components'
 import Modal from '@mui/material/Modal';
+import { Analytics } from '@vercel/analytics/react';
 import './App.css'
 import Header from './components/Header'
 import { darkTheme, lightTheme } from './themes/theme.ts';
@@ -42,6 +43,7 @@ function App() {
         <TechCarousel isDark={isDark} />
         <Projects handleOpenModal={handleOpenModal} />
         <Footer />
+        <Analytics />
       </div>
     </ThemeProvider>
   )
